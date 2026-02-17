@@ -11,22 +11,22 @@ Automate everything. Scripts, playbooks, pipelines, and infrastructure as code.
 |===
 |Domain |Coverage
 
-|**xref:languages/index.adoc[Languages]**
+|**Languages**
 |Python, Bash, PowerShell, Go
 
-|**xref:config-mgmt/index.adoc[Configuration Management]**
+|**Configuration Management**
 |Ansible playbooks, roles, inventory, vault
 
-|**xref:iac/index.adoc[Infrastructure as Code]**
+|**Infrastructure as Code**
 |Terraform, Pulumi, Packer
 
-|**xref:cicd/index.adoc[CI/CD]**
+|**CI/CD**
 |GitHub Actions, GitLab CI, Jenkins
 
-|**xref:gitops/index.adoc[GitOps]**
+|**GitOps**
 |ArgoCD, Flux
 
-|**xref:api/index.adoc[API Automation]**
+|**API Automation**
 |REST, GraphQL, CLI development
 |===
 
@@ -86,6 +86,6 @@ Automate everything. Scripts, playbooks, pipelines, and infrastructure as code.
 
 == Related
 
-* xref:linux::automation/index.adoc[Linux Automation]
+* xref:linux::index.adoc[Linux] — Linux automation
 * xref:cloud::index.adoc[Cloud] — Cloud-specific automation
-* xref:security::secrets/vault.adoc[Vault] — Secrets for automation
+* xref:security::index.adoc[Security] — Secrets for automation
