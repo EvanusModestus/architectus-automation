@@ -1,0 +1,91 @@
+= Automation
+:description: Infrastructure as code, configuration management, and CI/CD
+:navtitle: Automation
+
+[.lead]
+Automate everything. Scripts, playbooks, pipelines, and infrastructure as code.
+
+== Core Competencies
+
+[cols="1,2"]
+|===
+|Domain |Coverage
+
+|**xref:languages/index.adoc[Languages]**
+|Python, Bash, PowerShell, Go
+
+|**xref:config-mgmt/index.adoc[Configuration Management]**
+|Ansible playbooks, roles, inventory, vault
+
+|**xref:iac/index.adoc[Infrastructure as Code]**
+|Terraform, Pulumi, Packer
+
+|**xref:cicd/index.adoc[CI/CD]**
+|GitHub Actions, GitLab CI, Jenkins
+
+|**xref:gitops/index.adoc[GitOps]**
+|ArgoCD, Flux
+
+|**xref:api/index.adoc[API Automation]**
+|REST, GraphQL, CLI development
+|===
+
+== Automation Philosophy
+
+[arabic]
+. **Idempotent** — running twice produces same result
+. **Declarative** — describe desired state, not steps
+. **Version controlled** — everything in git
+. **Tested** — lint, validate, test before deploy
+. **Documented** — self-documenting code with clear comments
+
+== Tool Selection
+
+[cols="1,1,2"]
+|===
+|Need |Tool |Why
+
+|Config management
+|{tool-ansible}
+|Agentless, YAML, massive module library
+
+|Cloud infrastructure
+|{tool-terraform}
+|Multi-cloud, state management, modules
+
+|Container infrastructure
+|{tool-pulumi}
+|Real programming languages, type safety
+
+|Image building
+|{tool-packer}
+|Multi-platform, consistent images
+|===
+
+== Ansible Example
+
+[source,yaml]
+----
+---
+- name: Configure web servers
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Install nginx
+      ansible.builtin.package:
+        name: nginx
+        state: present
+
+    - name: Start nginx
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
+----
+
+== Related
+
+* xref:linux::automation/index.adoc[Linux Automation]
+* xref:cloud::index.adoc[Cloud] — Cloud-specific automation
+* xref:security::secrets/vault.adoc[Vault] — Secrets for automation

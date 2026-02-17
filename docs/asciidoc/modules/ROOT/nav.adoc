@@ -1,0 +1,41 @@
+* xref:index.adoc[Automation Overview]
+
+.Languages
+* xref:languages/index.adoc[Overview]
+* xref:languages/python.adoc[Python]
+* xref:languages/bash.adoc[Bash]
+* xref:languages/powershell.adoc[PowerShell]
+* xref:languages/go.adoc[Go]
+
+.Configuration Management
+* xref:config-mgmt/index.adoc[Overview]
+* xref:config-mgmt/ansible.adoc[Ansible]
+* xref:config-mgmt/ansible-roles.adoc[Ansible Roles]
+* xref:config-mgmt/ansible-inventory.adoc[Dynamic Inventory]
+* xref:config-mgmt/ansible-vault.adoc[Ansible Vault]
+
+.Infrastructure as Code
+* xref:iac/index.adoc[Overview]
+* xref:iac/terraform.adoc[Terraform]
+* xref:iac/terraform-modules.adoc[Terraform Modules]
+* xref:iac/terraform-state.adoc[State Management]
+* xref:iac/pulumi.adoc[Pulumi]
+* xref:iac/packer.adoc[Packer]
+
+.CI/CD
+* xref:cicd/index.adoc[Overview]
+* xref:cicd/github-actions.adoc[GitHub Actions]
+* xref:cicd/gitlab-ci.adoc[GitLab CI]
+* xref:cicd/jenkins.adoc[Jenkins]
+* xref:cicd/pipeline-patterns.adoc[Pipeline Patterns]
+
+.GitOps
+* xref:gitops/index.adoc[Overview]
+* xref:gitops/argocd.adoc[ArgoCD]
+* xref:gitops/flux.adoc[Flux]
+
+.API Automation
+* xref:api/index.adoc[Overview]
+* xref:api/rest.adoc[REST APIs]
+* xref:api/graphql.adoc[GraphQL]
+* xref:api/cli-development.adoc[CLI Development]

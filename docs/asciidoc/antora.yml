@@ -1,0 +1,33 @@
+name: automation
+title: Automation
+version: '2026'
+start_page: ROOT:index.adoc
+nav:
+  - modules/ROOT/nav.adoc
+
+asciidoc:
+  attributes:
+    doc-id: ARCHITECTUS-AUTOMATION
+    revdate: '2026-02-17'
+    author: Architectus
+    icons: font
+    source-highlighter: highlight.js
+    experimental: ''
+    page-pagination: true
+
+    # Languages
+    lang-python: Python
+    lang-bash: Bash
+    lang-powershell: PowerShell
+    lang-go: Go
+
+    # Tools
+    tool-ansible: Ansible
+    tool-terraform: Terraform
+    tool-pulumi: Pulumi
+    tool-packer: Packer
+
+    # CI/CD
+    ci-github: GitHub Actions
+    ci-gitlab: GitLab CI
+    ci-jenkins: Jenkins
